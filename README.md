@@ -1,38 +1,30 @@
 # Dana Engels
 
-I'm a Computer Science student at Western Governors University making a career shift into software engineering.
+I'm a Computer Science student at Western Governors University working toward a career in software engineering. I expect to graduate in September 2027.
 
-My path into software started with practical problems: drafting workflows, construction operations, business systems, and making real work clearer. As the owner of Whatcom House Plans, I have completed 100+ drafting projects and built the company's public website.
+I've spent the last decade running Whatcom House Plans, where I've delivered more than 200 residential drafting projects. That work has meant figuring out what people need, managing projects, and finding ways to make the work go more smoothly. I'm bringing that experience into software.
 
-Now I'm building toward software and AI engineering through coursework, practical projects, and visible proof of work.
+## Projects
 
-## Current Focus
+- **[Architectural Drafting Estimator](https://github.com/dana-engels/architectural-drafting-estimator-V2)** — A Python, Flask, and SQLite app for itemized drafting estimates and saved revisions. It grew out of the estimating work I do in my business.
+- **[Media Intake Validator](https://github.com/dana-engels/media-intake-validator-V2)** — A Flask API that uses ffprobe to inspect video files, checks them against an example delivery policy, and saves the results in SQLite.
 
-- Python and JavaScript
-- Computer Science fundamentals
-- Full-stack web development
-- Automation and workflow tooling
-- AI-assisted software development
-- Clear documentation and visible proof of work
+Both projects run locally and include setup instructions, examples, automated tests, and current limitations.
 
-## What I'm Building
+## Websites and everyday tools
 
-I'm working on focused projects that grow naturally from school and real-world problems. My goal is to show the process honestly: what I am learning, what I can support today, and how my work improves over time.
+I also build things I want to use, with help from AI.
 
-## Current Public Work
+- **[Whatcom House Plans](https://whatcomhp.com)** — The public website for my residential drafting business. [Source](https://github.com/dana-engels/whatcom-house-plans).
+- **[Daybar](https://github.com/dana-engels/daybar)** — I balance work, school, business, family, and my health, and I can lose track of time when I get deep into my work. Daybar keeps my routine in the Mac menu bar, with my own colors and icons and a quick heads-up when it's time to move on.
+- **[Codex Allowance](https://github.com/dana-engels/codex-allowance)** — I kept opening Codex to check my current token usage. I wanted to keep my pet off to the side, keep prompting, and glance at my menu bar to see how much allowance I had left before it reset. This is an independent utility.
 
-- [Dana Engels Product OS](https://danaengels.com): my interactive software portfolio and current professional home.
-- [Portfolio Source](https://github.com/dana-engels/dana-portfolio): the source for Product OS.
-- [Whatcom House Plans](https://whatcomhp.com): the public website for my residential drafting business.
+The Mac apps include source-build instructions.
 
-## Background I Bring With Me
+## What I'm learning and using
 
-Before moving deeper into computer science, I spent years building systems in construction and ministry: workflows, onboarding, volunteer teams, livestream and audio systems, documentation, business operations, and group structures.
-
-That experience shaped how I think about software. I like finding friction, understanding the system behind it, and building something cleaner.
+Python, Flask, SQLite, and Git through projects, plus Java and SQL through coursework. I earned the LPI Linux Essentials certificate in October 2026.
 
 ## Connect
 
-- Portfolio: https://danaengels.com
-- LinkedIn: https://www.linkedin.com/in/dana-engels/
-- GitHub: https://github.com/dana-engels
+[LinkedIn](https://www.linkedin.com/in/dana-engels/)
