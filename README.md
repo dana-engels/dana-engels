@@ -1,6 +1,6 @@
 # Dana Engels
 
-I'm a Computer Science student at Western Governors University pursuing software engineering. I expect to graduate in September 2027.
+I'm a Computer Science student at Western Governors University pursuing software engineering. I expect to graduate between September 2027 - March 2028.
 
 I run Whatcom House Plans, where I've delivered more than 200 residential drafting projects. I bring that experience in working through requirements, technical constraints, and client needs to the software I build.
 
